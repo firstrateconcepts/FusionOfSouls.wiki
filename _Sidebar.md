@@ -1,4 +1,13 @@
-* **[Ideas](https://github.com/runt9/FusionOfSouls/wiki/Ideas)**
-  * [Basic Run Layout Progression](https://github.com/runt9/FusionOfSouls/wiki/Basic-Run-Layout-Progression)
-  * [Meta Progression](https://github.com/runt9/FusionOfSouls/wiki/Meta-Progression)
-  * [Disorganized Brainstorming](https://github.com/runt9/FusionOfSouls/wiki/Disorganized-Brainstorming)
+**[Ideas](https://github.com/runt9/FusionOfSouls/wiki/Ideas)**
+* [Ability Ideas](https://github.com/runt9/FusionOfSouls/wiki/Ability-Ideas)
+* [Attributes](https://github.com/runt9/FusionOfSouls/wiki/Attributes)
+* [Battle Mechanics](https://github.com/runt9/FusionOfSouls/wiki/Battle-Mechanics)
+* [Basic Run Layout Progression](https://github.com/runt9/FusionOfSouls/wiki/Basic-Run-Layout-Progression)
+* [Classes](https://github.com/runt9/FusionOfSouls/wiki/Classes)
+* [Heroes](https://github.com/runt9/FusionOfSouls/wiki/Heroes)
+* [Loot Mechanics](https://github.com/runt9/FusionOfSouls/wiki/Loot-Mechanics)
+* [Meta Progression](https://github.com/runt9/FusionOfSouls/wiki/Meta-Progression)
+* [Passive Synergy Ideas](https://github.com/runt9/FusionOfSouls/wiki/Passive-Synergy-Ideas)
+* [Scaling Difficulty](https://github.com/runt9/FusionOfSouls/wiki/Scaling-Difficulty)
+* [Status Effects](https://github.com/runt9/FusionOfSouls/wiki/Status-Effects)
+* [Disorganized Brainstorming](https://github.com/runt9/FusionOfSouls/wiki/Disorganized-Brainstorming)
