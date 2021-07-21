@@ -72,3 +72,6 @@
     * CD = `10 / (sqrt(158) / 10)`
     * CD = `10 / 1.26`
     * CD = 7.94s
+
+Random example with some numbers thrown around for kicks
+![Attribute Numbers](https://i.imgur.com/N82zpRS.png)
