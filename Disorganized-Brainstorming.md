@@ -49,3 +49,4 @@
 * Heroes gain XP from battles, more from elites & bosses, and level up
   * At a minimum, levelling up increases Primary Attributes
   * Random other thoughts are coming to mind for other bonuses on level-up, whether they be upgrades to that Hero’s skill, new passives, etc
+* Instead of "items" being things like equipment (new weapons, armour, etc), items will be "Runes" that you either slot into some Rune holder your hero wears or crush to fuse some of its power into your hero.
