@@ -54,3 +54,4 @@
   * Metrics gathering will be opt-out but we can prompt users on first opening the game
   * Will need to setup a cloud server to store the metrics
   * Lots of metrics can be gathered, but ultimately looking for metrics to balance around such as win rates with certain heroes, passives, fusion percentages, etc
+* Pathing may need to not be STS-like since that makes people angry. Maybe each fight you get 2 options of where to go next, randomly generated?
