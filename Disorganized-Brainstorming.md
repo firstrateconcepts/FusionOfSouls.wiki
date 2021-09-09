@@ -50,3 +50,7 @@
   * At a minimum, levelling up increases Primary Attributes
   * Random other thoughts are coming to mind for other bonuses on level-up, whether they be upgrades to that Hero’s skill, new passives, etc
 * Instead of "items" being things like equipment (new weapons, armour, etc), items will be "Runes" that you either slot into some Rune holder your hero wears or crush to fuse some of its power into your hero.
+* Will want in-game statistics (runs, win-loss, units killed, etc) as well as metrics gathering
+  * Metrics gathering will be opt-out but we can prompt users on first opening the game
+  * Will need to setup a cloud server to store the metrics
+  * Lots of metrics can be gathered, but ultimately looking for metrics to balance around such as win rates with certain heroes, passives, fusion percentages, etc
