@@ -47,6 +47,7 @@ Post Battle:
     * +1 Life (Rare)
     * +1 Room Selection (Rare, maybe too OP to drop from elites)
     * +1 (things?) dropped from Loot chests (Probably Legendary?)
+    * +1 Run Upgrade options from Elites & Bosses (Rare or Legendary)
 * Next Room button shows dialog with (#) Room options (base 2, increased via meta-progression and run upgrades)
   * Rooms are (weighted + randomly) selected from the following list:
     * Normal battle (tooltip shows units) (incredibly high weight to show up at least 1 per selection, medium weight 2 per, low weight 3+ per)
