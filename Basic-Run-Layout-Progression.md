@@ -16,3 +16,43 @@ Typical roguelite layout:
   * Merchants
   * Loot Chests
   * Events
+
+Post Battle:
+* Dialog pops up with the following:
+  * Total gold income
+  * Unit/Rune selection
+  * Hero XP gain
+  * Run Upgrade (If elite or boss)
+  * "Next room" Button
+* Total Gold just animates gold into your gold on the top bar
+* Unit/Rune selection opens a new dialog
+  * 2 Squares, one unit one rune. Clicking one closes the dialog
+  * 2 Buttons, one for hero one for boss
+* Hero XP gain pops up XP bar animation
+  * If level up, briefly shows attribute upgrade, then shows level up dialog
+    * Level up dialog has 2 options from that hero's current level "pool" of upgrades at that level
+    * _(Runt idea): I want to make this a skill tree in the future and each hero has its own skill tree_
+* Run Upgrade pops up dialog with (3?) upgrade options
+  * On elite fights, player must select one. On boss fights, player can take all (or as many as they want)
+  * Options are (randomly?) selected from the following pool (loot level affects?):
+    * +1 Loot level (Common)
+    * +1 Unit cap (Uncommon)
+    * +1 Rune cap (Uncommon)
+    * +(1-3) Fusion cap
+      * +1 is Common, +2 is Uncommon, +3 is Rare
+    * +(?%) Hero XP
+      * Scaled based on rarity roll, something like 25%-100%
+    * +(#?) Flat gold income
+      * Scaled based on rarity roll, something like 1-4
+    * +1 Life (Rare)
+    * +1 Room Selection (Rare, maybe too OP to drop from elites)
+    * +1 (things?) dropped from Loot chests (Probably Legendary?)
+* Next Room button shows dialog with (#) Room options (base 2, increased via meta-progression and run upgrades)
+  * Rooms are (weighted + randomly) selected from the following list:
+    * Normal battle (tooltip shows units) (incredibly high weight to show up at least 1 per selection, medium weight 2 per, low weight 3+ per)
+    * Elite battle (tooltip shows units) (clamped to 1-3 per floor)
+    * Shop (shop info detailed later)
+    * Loot chest (Could contain anything, units, runes, run upgrades, straight up raw fusions, or just pure gold)
+    * Random Event (Probably one of the last systems to be implemented, this one is painful)
+    * "Deal with the Devil" type mechanic (will need to come up with ideas for this)
+    * "Blood" Shop? (Can spend lives for stuff)
