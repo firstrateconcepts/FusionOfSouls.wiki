@@ -51,7 +51,8 @@ Post Battle:
   * Rooms are (weighted + randomly) selected from the following list:
     * Normal battle (tooltip shows units) (incredibly high weight to show up at least 1 per selection, medium weight 2 per, low weight 3+ per)
     * Elite battle (tooltip shows units) (clamped to 1-3 per floor)
-    * Shop (shop info detailed later)
+    * Shop
+      * Contains 5 units/runes, 3 run upgrades, and ability to sell units/runes
     * Loot chest (Could contain anything, units, runes, run upgrades, straight up raw fusions, or just pure gold)
     * Random Event (Probably one of the last systems to be implemented, this one is painful)
     * "Deal with the Devil" type mechanic (will need to come up with ideas for this)
