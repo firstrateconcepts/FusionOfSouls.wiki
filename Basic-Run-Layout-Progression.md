@@ -25,14 +25,14 @@ Post Battle:
   * Run Upgrade (If elite or boss)
   * "Next room" Button
 * Total Gold just animates gold into your gold on the top bar
-* Unit/Rune selection opens a new dialog
+* Unit/Rune selection opens a new dialog (can be rerolled)
   * 2 Squares, one unit one rune. Clicking one closes the dialog
   * 2 Buttons, one for hero one for boss
 * Hero XP gain pops up XP bar animation
   * If level up, briefly shows attribute upgrade, then shows level up dialog
-    * Level up dialog has 2 options from that hero's current level "pool" of upgrades at that level
+    * Level up dialog has 2 options from that hero's current level "pool" of upgrades at that level (can be rerolled)
     * _(Runt idea): I want to make this a skill tree in the future and each hero has its own skill tree_
-* Run Upgrade pops up dialog with (3?) upgrade options
+* Run Upgrade pops up dialog with (3?) upgrade options (can be rerolled)
   * On elite fights, player must select one. On boss fights, player can take all (or as many as they want)
   * Options are (randomly?) selected from the following pool (loot level affects?):
     * +1 Loot level (Common)
@@ -48,13 +48,15 @@ Post Battle:
     * +1 Room Selection (Rare, maybe too OP to drop from elites)
     * +1 (things?) dropped from Loot chests (Probably Legendary?)
     * +1 Run Upgrade options from Elites & Bosses (Rare or Legendary)
-* Next Room button shows dialog with (#) Room options (base 2, increased via meta-progression and run upgrades)
+    * +(#) Reroll tokens
+      * Scaled based on rarity, maybe like 2-6?
+* Next Room button shows dialog with (#) Room options (base 2, increased via meta-progression and run upgrades) (can be rerolled)
   * Rooms are (weighted + randomly) selected from the following list:
     * Normal battle (tooltip shows units) (incredibly high weight to show up at least 1 per selection, medium weight 2 per, low weight 3+ per)
     * Elite battle (tooltip shows units) (clamped to 1-3 per floor)
     * Shop
-      * Contains 5 units/runes, 3 run upgrades, and ability to sell units/runes
-    * Loot chest (Could contain anything, units, runes, run upgrades, straight up raw fusions, or just pure gold)
+      * Contains 5 units/runes, 3 run upgrades, and ability to sell units/runes (can be rerolled)
+    * Loot chest (Could contain anything, units, runes, run upgrades, straight up raw fusions, or just pure gold) (CANNOT be rerolled)
     * Random Event (Probably one of the last systems to be implemented, this one is painful)
     * "Deal with the Devil" type mechanic (will need to come up with ideas for this)
     * "Blood" Shop? (Can spend lives for stuff)
