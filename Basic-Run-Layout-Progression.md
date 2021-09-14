@@ -25,6 +25,11 @@ Post Battle:
   * Run Upgrade (If elite or boss)
   * "Next room" Button
 * Total Gold just animates gold into your gold on the top bar
+  * 1 Gold / floor
+  * 1 Gold per enemy killed (2x on elite fight, 5x for boss fight)
+  * 1 Gold if no unit died
+    * May be unbalanced in favor of hero-only runs
+  * 1 Gold / 10 gold saved including the gold calculated up until this point
 * Unit/Rune selection opens a new dialog (can be rerolled)
   * 2 Squares, one unit one rune. Clicking one closes the dialog
   * 2 Buttons, one for hero one for boss
