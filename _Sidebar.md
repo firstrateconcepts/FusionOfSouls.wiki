@@ -1,5 +1,6 @@
 **[Ideas](https://github.com/runt9/FusionOfSouls/wiki/Ideas)**
-* [Ability Ideas](https://github.com/runt9/FusionOfSouls/wiki/Ability-Ideas)
+* [Ability System](https://github.com/runt9/FusionOfSouls/wiki/Ability-System)
+  * [Ability Ideas](https://github.com/runt9/FusionOfSouls/wiki/Ability-Ideas)
 * [Attributes](https://github.com/runt9/FusionOfSouls/wiki/Attributes)
 * [Battle Mechanics](https://github.com/runt9/FusionOfSouls/wiki/Battle-Mechanics)
 * [Basic Run Layout Progression](https://github.com/runt9/FusionOfSouls/wiki/Basic-Run-Layout-Progression)
