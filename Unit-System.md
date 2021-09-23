@@ -1,5 +1,12 @@
 Units in Fusion of Souls do not follow the pattern of most Autobattlers where there are defined Units with specific stats, passives, etc. Rather units (both player and enemy) are randomly generated via piecing together classes, passives, an ability, attribute bonuses, and so on. This creates a world where the unit possibilities are near limitless!
 
+## Unit Information
+* Units gain XP like heroes do but with no player control over their upgrades.
+* Each level gives the following:
+    * More primary attributes (based on class(es))
+    * +1 Class Stack of each of the unit's classes
+    * A chance (increasing with level) to gain another randomly rolled Fusion option (based on loot level)
+
 ## Randomly generated units
 * First rolls rarity
 * Rarity determines # of classes (1, 2, 3, 3 respectively for C/U/R/L)
