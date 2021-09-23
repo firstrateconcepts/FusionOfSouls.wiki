@@ -28,6 +28,9 @@ _See [Unit System](https://github.com/runt9/FusionOfSouls/wiki/Unit-System)_
 
 ## Relics
 
-Relics are run-wide bonuses that either affect the run at a meta level or affect all units on the battlefield
+* Relics are run-wide bonuses that either affect the run at a meta level or affect all units on the battlefield
+* Elites are guaranteed to drop one relic
+* Bosses are guaranteed to drop one relic, and the relic's rarity is increased by 1 level after the roll
+  * I.E. Bosses can never drop Common Relics, only Uncommon or higher)
 
 _See [Relic Ideas](https://github.com/runt9/FusionOfSouls/wiki/Relic-Ideas) for more_
