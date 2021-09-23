@@ -5,6 +5,7 @@
 * [Basic Run Layout Progression](https://github.com/runt9/FusionOfSouls/wiki/Basic-Run-Layout-Progression)
 * [Classes](https://github.com/runt9/FusionOfSouls/wiki/Classes)
 * [Heroes](https://github.com/runt9/FusionOfSouls/wiki/Heroes)
+  * [Fusion System](https://github.com/runt9/FusionOfSouls/wiki/Fusion-System)
 * [Loot Mechanics](https://github.com/runt9/FusionOfSouls/wiki/Loot-Mechanics)
 * [Meta Progression](https://github.com/runt9/FusionOfSouls/wiki/Meta-Progression)
 * [Passive Synergy Ideas](https://github.com/runt9/FusionOfSouls/wiki/Passive-Synergy-Ideas)
