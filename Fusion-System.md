@@ -7,3 +7,4 @@ The Fusion system is the core mechanic about Fusion of Souls that attempts to ma
   * If the player attempts to Fuse a unit or rune with a passive or ability augment that the Hero already has, that option will be greyed out
 * Certain passives and/or ability augments will have bespoke synergies that add another layer of bonus to the Hero
   * This can manifest in many ways, such as increasing the power of the Fusion or even transforming the Fusion into something entirely different!
+* _[Adrian Thought]_: What if units gave the option to fuse their class stacks into the Hero?
