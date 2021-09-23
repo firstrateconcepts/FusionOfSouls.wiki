@@ -2,18 +2,19 @@ Run start:
 * Choose a hero
   * Each hero has a different auto-attack, base stats, and active ability
   * Basic concept start with Warrior, Ranger, Mage, unlock more via meta-progression
-* Choose 1 of 3 random minions
+* Choose 1 of 3 random units
   * These will always be “common” rarity initially
-* Choose 1 of 3 random items
+* Choose 1 of 3 random runes
   * These will always be “common” rarity initially
 
 Typical roguelite layout:
 * 3 floors
-* 1 boss per floor
+* 10 rooms per floor + boss fight
+* Boss is a combination of a random fusion from each unchosen unit/rune from post-battle rewards
 * Floors contain:
   * Regular fights
   * Elite fights
-  * Merchants
+  * Shops
   * Loot Chests
   * Events
 
