@@ -56,6 +56,8 @@
   * Lots of metrics can be gathered, but ultimately looking for metrics to balance around such as win rates with certain heroes, passives, fusion percentages, etc
 * Pathing may need to not be STS-like since that makes people angry. Maybe each fight you get 2 options of where to go next, randomly generated?
 * I'm starting to think maybe upgrading units has merit, even with the game focused on fusion.
-  * 3 Units combine into a level 2 unit, gaining 25% increased all primary attributes as well as an extra passive
-  * 3 level 2 Units combine into a level 3 unit, gaining 100% increased all primary attributes as well as a guaranteed legendary passive
-  * When fusing a level 2 or 3 unit, the newly added passives become available as options, and the base stat increase option is increased by the same factor of the level of the unit
+  * ~~3 Units combine into a level 2 unit, gaining 25% increased all primary attributes as well as an extra passive~~
+  * ~~3 level 2 Units combine into a level 3 unit, gaining 100% increased all primary attributes as well as a guaranteed legendary passive~~
+  * ~~When fusing a level 2 or 3 unit, the newly added passives become available as options, and the base stat increase option is increased by the same factor of the level of the unit~~
+  * Units gain XP like heroes do but with no player control over their upgrades.
+  * Upgrades are more attribute modifiers, flat attribute increases, and new passives
