@@ -13,4 +13,5 @@
 * [Passive Synergy Ideas](https://github.com/runt9/FusionOfSouls/wiki/Passive-Synergy-Ideas)
 * [Scaling Difficulty](https://github.com/runt9/FusionOfSouls/wiki/Scaling-Difficulty)
 * [Status Effects](https://github.com/runt9/FusionOfSouls/wiki/Status-Effects)
+* [Unit System](https://github.com/runt9/FusionOfSouls/wiki/Unit-System)
 * [Disorganized Brainstorming](https://github.com/runt9/FusionOfSouls/wiki/Disorganized-Brainstorming)
