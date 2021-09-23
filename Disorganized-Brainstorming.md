@@ -60,4 +60,11 @@
   * ~~3 level 2 Units combine into a level 3 unit, gaining 100% increased all primary attributes as well as a guaranteed legendary passive~~
   * ~~When fusing a level 2 or 3 unit, the newly added passives become available as options, and the base stat increase option is increased by the same factor of the level of the unit~~
   * Units gain XP like heroes do but with no player control over their upgrades.
-  * Upgrades are more attribute modifiers, flat attribute increases, and new passives
+  * Each level gives the following:
+    * More primary attributes (based on class(es))
+    * +1 Class Stack of each of the unit's classes
+    * Another randomly rolled Fusion option (based on loot level)
+* "Relic" System (not called relics so it's not so obvious it's cloned from StS)
+  * These are passive bonuses that are more global effects than single-unit passives
+  * Examples would be things like "All units gain 1% HP regen", "Loot rolls are lucky", "First reroll of any rerollable option is free", "+1 Gold from battles", etc
+  * Guaranteed drop from Elite fights and Bosses in addition to "run upgrades", bosses automatically add a level of rarity to the rarity roll (so bosses can never give Common relics, always Uncommon or better)
